@@ -5,7 +5,7 @@
 5    dan metadata aplikasi harus didaftarkan di sini.
 6-->
 7<manifest xmlns:android="http://schemas.android.com/apk/res/android"
-8    package="com.naufal.helloworld"
+8    package="com.rury.helloworld"
 9    android:versionCode="1"
 10    android:versionName="1.0" >
 11
@@ -15,53 +15,53 @@
 15
 16    <permission
 16-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
-17        android:name="com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17        android:name="com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
 17-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
 18        android:protectionLevel="signature" />
 18-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
 19
-20    <uses-permission android:name="com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20    <uses-permission android:name="com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 20-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
 20-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
 21
 22    <application
-22-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
+22-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
 23        android:allowBackup="true"
-23-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:10:9-35
+23-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:10:9-35
 24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
 24-->[androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
 25        android:debuggable="true"
 26        android:extractNativeLibs="false"
 27        android:icon="@mipmap/ic_launcher"
-27-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:11:9-43
+27-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:11:9-43
 28        android:label="@string/app_name"
-28-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:12:9-41
+28-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:12:9-41
 29        android:roundIcon="@mipmap/ic_launcher_round"
-29-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:13:9-54
+29-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:13:9-54
 30        android:supportsRtl="true"
-30-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:14:9-35
+30-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:14:9-35
 31        android:testOnly="true"
 32        android:theme="@style/Theme.HelloWorld" >
-32-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:15:9-48
+32-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:15:9-48
 33        <activity
-33-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:17:9-26:20
-34            android:name="com.naufal.helloworld.MainActivity"
-34-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:18:13-41
+33-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:17:9-26:20
+34            android:name="com.rury.helloworld.MainActivity"
+34-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:18:13-41
 35            android:exported="true"
-35-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:19:13-36
+35-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:19:13-36
 36            android:label="@string/app_name"
-36-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:20:13-45
+36-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:20:13-45
 37            android:theme="@style/Theme.HelloWorld" >
-37-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:21:13-52
+37-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:21:13-52
 38            <intent-filter>
-38-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:22:13-25:29
+38-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:22:13-25:29
 39                <action android:name="android.intent.action.MAIN" />
-39-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:23:17-69
-39-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:23:25-66
+39-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:23:17-69
+39-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:23:25-66
 40
 41                <category android:name="android.intent.category.LAUNCHER" />
-41-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:24:17-77
-41-->C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:24:27-74
+41-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:24:17-77
+41-->C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:24:27-74
 42            </intent-filter>
 43        </activity>
 44        <activity
@@ -81,7 +81,7 @@
 51-->[androidx.emoji2:emoji2:1.3.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\808dfd400157ab21804c849f3a6a1566\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
 52            android:name="androidx.startup.InitializationProvider"
 52-->[androidx.emoji2:emoji2:1.3.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\808dfd400157ab21804c849f3a6a1566\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
-53            android:authorities="com.naufal.helloworld.androidx-startup"
+53            android:authorities="com.rury.helloworld.androidx-startup"
 53-->[androidx.emoji2:emoji2:1.3.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\808dfd400157ab21804c849f3a6a1566\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
 54            android:exported="false" >
 54-->[androidx.emoji2:emoji2:1.3.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\808dfd400157ab21804c849f3a6a1566\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37

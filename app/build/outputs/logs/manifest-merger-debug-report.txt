@@ -1,9 +1,9 @@
 -- Merging decision tree log ---
 manifest
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:7:1-30:12
 MERGED from [com.google.android.material:material:1.14.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\75554e39ac1e72a53de191f34ff61b5a\workspace\transformed\material-1.14.0\AndroidManifest.xml:17:1-24:12
 MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\A485\.gradle\caches\9.3.0\transforms\a2bd3e544d31ee79695c6ca9ea746808\workspace\transformed\jetified-material3-release\AndroidManifest.xml:17:1-22:12
 MERGED from [androidx.compose.material:material-android:1.7.6] C:\Users\A485\.gradle\caches\9.3.0\transforms\39920d7cecc41fee0a43bbb7d6d04f5c\workspace\transformed\jetified-material-release\AndroidManifest.xml:2:1-7:12
@@ -76,16 +76,16 @@ MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\A485\.gradle\caches
 MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\A485\.gradle\caches\9.3.0\transforms\3d3995072ee5ed3a3ab8ba5ab4740a63\workspace\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
 MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\fe5e721724595b0b483b49a0f8ec13f4\workspace\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
 	package
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 	android:versionName
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 	android:versionCode
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 	xmlns:android
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:7:11-69
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:7:11-69
 application
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:9:5-28:19
 MERGED from [com.google.android.material:material:1.14.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\75554e39ac1e72a53de191f34ff61b5a\workspace\transformed\material-1.14.0\AndroidManifest.xml:22:5-20
 MERGED from [com.google.android.material:material:1.14.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\75554e39ac1e72a53de191f34ff61b5a\workspace\transformed\material-1.14.0\AndroidManifest.xml:22:5-20
 MERGED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\A485\.gradle\caches\9.3.0\transforms\651cbfb1657ceac0fe72b1708c6a3ba2\workspace\transformed\jetified-ui-tooling-release\AndroidManifest.xml:22:5-26:19
@@ -107,45 +107,45 @@ MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\A485\.gradle\cache
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\A485\.gradle\caches\9.3.0\transforms\c3090e5d08c10ee7d13306dcd7c5a2ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\A485\.gradle\caches\9.3.0\transforms\c3090e5d08c10ee7d13306dcd7c5a2ac\workspace\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
 	android:extractNativeLibs
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 	android:appComponentFactory
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
 	android:supportsRtl
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:14:9-35
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:14:9-35
 	android:label
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:12:9-41
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:12:9-41
 	android:roundIcon
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:13:9-54
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:13:9-54
 	android:icon
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:11:9-43
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:11:9-43
 	android:allowBackup
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:10:9-35
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:10:9-35
 	android:theme
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:15:9-48
-activity#com.naufal.helloworld.MainActivity
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:17:9-26:20
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:15:9-48
+activity#com.rury.helloworld.MainActivity
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:17:9-26:20
 	android:label
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:20:13-45
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:20:13-45
 	android:exported
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:19:13-36
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:19:13-36
 	android:theme
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:21:13-52
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:21:13-52
 	android:name
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:18:13-41
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:18:13-41
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:22:13-25:29
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:22:13-25:29
 action#android.intent.action.MAIN
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:23:17-69
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:23:17-69
 	android:name
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:23:25-66
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:23:25-66
 category#android.intent.category.LAUNCHER
-ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:24:17-77
+ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:24:17-77
 	android:name
-		ADDED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml:24:27-74
+		ADDED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml:24:27-74
 uses-sdk
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
-INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
+INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 MERGED from [com.google.android.material:material:1.14.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\75554e39ac1e72a53de191f34ff61b5a\workspace\transformed\material-1.14.0\AndroidManifest.xml:20:5-44
 MERGED from [com.google.android.material:material:1.14.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\75554e39ac1e72a53de191f34ff61b5a\workspace\transformed\material-1.14.0\AndroidManifest.xml:20:5-44
 MERGED from [androidx.compose.material3:material3-android:1.3.1] C:\Users\A485\.gradle\caches\9.3.0\transforms\a2bd3e544d31ee79695c6ca9ea746808\workspace\transformed\jetified-material3-release\AndroidManifest.xml:20:5-44
@@ -289,9 +289,9 @@ MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\A485\.g
 MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\fe5e721724595b0b483b49a0f8ec13f4\workspace\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
 MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\fe5e721724595b0b483b49a0f8ec13f4\workspace\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
 	android:targetSdkVersion
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 	android:minSdkVersion
-		INJECTED from C:\Mobile Nopal\HelloWorld\app\src\main\AndroidManifest.xml
+		INJECTED from C:\mobile rur\1.HelloWorld\app\src\main\AndroidManifest.xml
 activity#androidx.compose.ui.tooling.PreviewActivity
 ADDED from [androidx.compose.ui:ui-tooling-android:1.7.6] C:\Users\A485\.gradle\caches\9.3.0\transforms\651cbfb1657ceac0fe72b1708c6a3ba2\workspace\transformed\jetified-ui-tooling-release\AndroidManifest.xml:23:9-25:39
 	android:exported
@@ -332,7 +332,7 @@ ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transf
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
 	android:name
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
-permission#com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+permission#com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
 	android:protectionLevel
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
@@ -342,7 +342,7 @@ uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
-uses-permission#com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+uses-permission#com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
 ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
 	android:name
 		ADDED from [androidx.core:core:1.16.0] C:\Users\A485\.gradle\caches\9.3.0\transforms\919ed0232ec364829cef75b1a18a434a\workspace\transformed\core-1.16.0\AndroidManifest.xml:26:22-94

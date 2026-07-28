@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.naufal.helloworld.app-mergeDebugResources-2:/values-gl/values-gl.xml",
+            "outputFile": "com.rury.helloworld.app-mergeDebugResources-64:/values-gl/values-gl.xml",
             "map": [
                 {
                     "source": "C:\\Users\\A485\\.gradle\\caches\\9.3.0\\transforms\\919ed0232ec364829cef75b1a18a434a\\workspace\\transformed\\core-1.16.0\\res\\values-gl\\values-gl.xml",

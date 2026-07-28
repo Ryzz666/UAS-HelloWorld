@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.naufal.helloworld.app-mergeDebugResources-2:/values-large-v4/values-large-v4.xml",
+            "outputFile": "com.rury.helloworld.app-mergeDebugResources-64:/values-large-v4/values-large-v4.xml",
             "map": [
                 {
                     "source": "C:\\Users\\A485\\.gradle\\caches\\9.3.0\\transforms\\75554e39ac1e72a53de191f34ff61b5a\\workspace\\transformed\\material-1.14.0\\res\\values-large-v4\\values-large-v4.xml",

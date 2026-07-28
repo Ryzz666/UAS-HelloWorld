@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Hello World</string>
-    <string name="header_title">Hello World</string>
-    <string name="header_subtitle">Student Assignment App</string>
-    <string name="card_title">Data Information</string>
+    <string name="app_name">Rury App</string>
+    <string name="header_title">Welcome to Rury App</string>
+    <string name="header_subtitle">Student Profile Assignment</string>
+    <string name="card_title">Profile Information</string>
     <string name="hint_nama">Full Name</string>
     <string name="hint_nim">NIM / Student ID</string>
-    <string name="btn_submit">Submit Data</string>
-    <string name="result_title">Submission Result</string>
-    <string name="label_nama">Full Name</string>
+    <string name="btn_submit">Save Profile</string>
+    <string name="result_title">Profile Summary</string>
+    <string name="label_nama">Name</string>
     <string name="label_nim">NIM</string>
-    <string name="error_empty">All fields are required</string>
-    <string name="result_format">%1$s : %2$s\n%3$s : %4$s</string>
+    <string name="error_empty">Please fill in all details</string>
+    <string name="result_format">%1$s: %2$s\n%3$s: %4$s</string>
 </resources>

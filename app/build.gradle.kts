@@ -13,12 +13,12 @@ plugins {
 }
 
 android {
-    namespace = "com.naufal.helloworld"
+    namespace = "com.rury.helloworld"
 
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.naufal.helloworld"
+        applicationId = "com.rury.helloworld"
         minSdk = 26
         targetSdk = 35
         versionCode = 1

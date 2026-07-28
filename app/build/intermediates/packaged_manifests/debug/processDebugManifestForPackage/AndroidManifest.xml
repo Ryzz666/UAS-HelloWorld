@@ -5,7 +5,7 @@
     dan metadata aplikasi harus didaftarkan di sini.
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.naufal.helloworld"
+    package="com.rury.helloworld"
     android:versionCode="1"
     android:versionName="1.0" >
 
@@ -14,10 +14,10 @@
         android:targetSdkVersion="35" />
 
     <permission
-        android:name="com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+        android:name="com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
         android:protectionLevel="signature" />
 
-    <uses-permission android:name="com.naufal.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+    <uses-permission android:name="com.rury.helloworld.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
 
     <application
         android:allowBackup="true"
@@ -31,7 +31,7 @@
         android:testOnly="true"
         android:theme="@style/Theme.HelloWorld" >
         <activity
-            android:name="com.naufal.helloworld.MainActivity"
+            android:name="com.rury.helloworld.MainActivity"
             android:exported="true"
             android:label="@string/app_name"
             android:theme="@style/Theme.HelloWorld" >
@@ -50,7 +50,7 @@
 
         <provider
             android:name="androidx.startup.InitializationProvider"
-            android:authorities="com.naufal.helloworld.androidx-startup"
+            android:authorities="com.rury.helloworld.androidx-startup"
             android:exported="false" >
             <meta-data
                 android:name="androidx.emoji2.text.EmojiCompatInitializer"

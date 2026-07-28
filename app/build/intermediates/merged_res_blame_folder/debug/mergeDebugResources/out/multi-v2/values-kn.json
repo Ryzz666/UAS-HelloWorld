@@ -1,7 +1,7 @@
 {
     "logs": [
         {
-            "outputFile": "com.naufal.helloworld.app-mergeDebugResources-2:/values-kn/values-kn.xml",
+            "outputFile": "com.rury.helloworld.app-mergeDebugResources-64:/values-kn/values-kn.xml",
             "map": [
                 {
                     "source": "C:\\Users\\A485\\.gradle\\caches\\9.3.0\\transforms\\1399898709c13a2689290a000b8e8624\\workspace\\transformed\\jetified-foundation-release\\res\\values-kn\\values-kn.xml",
