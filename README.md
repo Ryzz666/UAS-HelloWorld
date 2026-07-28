@@ -1,7 +1,5 @@
 # Hello World
-<img src="https://github.com/user-attachments/assets/3600e0d9-d063-4ba0-957a-0e2c5988643e" alt="Screenshot 13" width="250" />
-
-
+<img src="https://github.com/user-attachments/assets/2f578620-5465-47e8-9066-26edce92e976" width="250" alt="Banner">
 ## Deskripsi
 
 Project ini dibuat sebagai salah satu tugas mata kuliah **Pemrograman Mobile** menggunakan Kotlin. Aplikasi digunakan untuk memasukkan data Nama dan NIM, kemudian menampilkan hasil input dengan validasi sederhana.
@@ -17,19 +15,9 @@ Project ini dibuat sebagai salah satu tugas mata kuliah **Pemrograman Mobile** m
 
 ---
 
-## Teknologi
 
-- Kotlin
-- Android Studio
-- Material 3
-- XML
+**Nama** : M.Yana Mabruri
 
----
-
-## Identitas
-
-**Nama** : NAUFAL DZAKI NIARDI
-
-**NIM** : 23083000159
+**NIM** : 23083000128
 
 **Mata Kuliah** : Pemrograman Mobile
